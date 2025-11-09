@@ -1,0 +1,18 @@
+#+title: Project
+* routes
+** session
+- /auth/login
+- /auth/signup
+** post
+- /posts
+- /posts/1
+** likes
+- /posts/1/like
+  - status
+    - boolean
+** comments
+- /posts/1/comments
+  - get all
+  - 10 per page
+  - order by oldest
+- /posts/1/comments/1
